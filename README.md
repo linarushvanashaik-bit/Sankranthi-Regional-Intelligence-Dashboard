@@ -180,7 +180,7 @@ These tests validate report structure and required fields. They do not independe
 
 ## 👩‍💻 Project Information
 
-**Project:** Sankranthi Regional Intelligence Dashboard (2027)
+**Project:** Sankranthi Regional Intelligence Dashboard
 
 **Domain:** Artificial Intelligence, Natural Language Processing and Business Intelligence
 
@@ -188,4 +188,4 @@ These tests validate report structure and required fields. They do not independe
 
 ---
 
-*Developed as an AI-powered regional intelligence application for Sankranthi/Pongal 2027.*
+*Developed as an AI-powered regional intelligence application for Sankranthi/Pongal.*
