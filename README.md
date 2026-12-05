@@ -1,5 +1,5 @@
 
-# Sankranthi Regional Intelligence Dashboard 2027
+# Sankranthi Regional Intelligence Dashboard
 
 ## ⭐ Main Project Output
 
