@@ -1,0 +1,115 @@
+
+{
+  "regions": [
+    {
+      "state": "Andhra Pradesh",
+      "state_code": "AP",
+      "candidates": [
+        {
+          "name": "Vijayawada",
+          "focus": ["retail", "transport", "agriculture"]
+        },
+        {
+          "name": "Visakhapatnam",
+          "focus": ["retail", "tourism", "port_trade"]
+        },
+        {
+          "name": "Guntur",
+          "focus": ["agriculture", "wholesale_trade"]
+        },
+        {
+          "name": "Tirupati",
+          "focus": ["tourism", "retail", "hospitality"]
+        }
+      ]
+    },
+    {
+      "state": "Telangana",
+      "state_code": "TS",
+      "candidates": [
+        {
+          "name": "Hyderabad",
+          "focus": ["retail", "hospitality", "transport"]
+        },
+        {
+          "name": "Warangal",
+          "focus": ["agriculture", "textiles", "retail"]
+        },
+        {
+          "name": "Karimnagar",
+          "focus": ["agriculture", "retail"]
+        },
+        {
+          "name": "Nizamabad",
+          "focus": ["agriculture", "wholesale_trade"]
+        }
+      ]
+    },
+    {
+      "state": "Tamil Nadu",
+      "state_code": "TN",
+      "candidates": [
+        {
+          "name": "Chennai",
+          "focus": ["retail", "transport", "hospitality"]
+        },
+        {
+          "name": "Coimbatore",
+          "focus": ["textiles", "manufacturing", "retail"]
+        },
+        {
+          "name": "Madurai",
+          "focus": ["tourism", "retail", "agriculture"]
+        },
+        {
+          "name": "Thanjavur",
+          "focus": ["agriculture", "rice_trade"]
+        }
+      ]
+    },
+    {
+      "state": "Kerala",
+      "state_code": "KL",
+      "candidates": [
+        {
+          "name": "Kochi",
+          "focus": ["tourism", "retail", "transport"]
+        },
+        {
+          "name": "Thiruvananthapuram",
+          "focus": ["retail", "tourism", "hospitality"]
+        },
+        {
+          "name": "Kozhikode",
+          "focus": ["retail", "food_trade", "tourism"]
+        },
+        {
+          "name": "Thrissur",
+          "focus": ["gold_trade", "retail", "agriculture"]
+        }
+      ]
+    },
+    {
+      "state": "Karnataka",
+      "state_code": "KA",
+      "candidates": [
+        {
+          "name": "Bengaluru",
+          "focus": ["retail", "hospitality", "transport"]
+        },
+        {
+          "name": "Mysuru",
+          "focus": ["tourism", "retail", "agriculture"]
+        },
+        {
+          "name": "Hubballi-Dharwad",
+          "focus": ["agriculture", "wholesale_trade"]
+        },
+        {
+          "name": "Belagavi",
+          "focus": ["agriculture", "manufacturing", "retail"]
+        }
+      ]
+    }
+  ]
+}

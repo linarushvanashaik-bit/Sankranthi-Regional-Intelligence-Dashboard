@@ -1,0 +1,38 @@
+
+{
+  "project_name": "Sankranthi Regional Intelligence",
+  "festival_year": 2027,
+  "states": [
+    {
+      "name": "Andhra Pradesh",
+      "code": "AP"
+    },
+    {
+      "name": "Telangana",
+      "code": "TS"
+    },
+    {
+      "name": "Tamil Nadu",
+      "code": "TN"
+    },
+    {
+      "name": "Kerala",
+      "code": "KL"
+    },
+    {
+      "name": "Karnataka",
+      "code": "KA"
+    }
+  ],
+  "analysis_dimensions": [
+    "cultural",
+    "business",
+    "agricultural"
+  ],
+  "sentiment_categories": [
+    "positive",
+    "negative",
+    "neutral",
+    "mixed"
+  ]
+}

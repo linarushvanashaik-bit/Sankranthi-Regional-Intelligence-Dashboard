@@ -1,0 +1,110 @@
+{
+    "project": "Sankranthi Business Sentiment Challenge",
+    "source_coverage": {
+        "states_covered": [
+            "Andhra Pradesh",
+            "Telangana",
+            "Tamil Nadu",
+            "Karnataka"
+        ],
+        "states_without_evidence": [
+            "Kerala"
+        ],
+        "total_relevant_articles": 14
+    },
+    "regional_sources": {
+        "Andhra Pradesh": {
+            "article_count": 5,
+            "regions": {
+                "Vijayawada": {
+                    "article_count": 3,
+                    "websites": [
+                        "news.google.com"
+                    ]
+                },
+                "Visakhapatnam": {
+                    "article_count": 2,
+                    "websites": [
+                        "news.google.com"
+                    ]
+                }
+            },
+            "websites": [
+                "news.google.com"
+            ],
+            "sentiment_dimensions": [
+                "cultural"
+            ]
+        },
+        "Telangana": {
+            "article_count": 2,
+            "regions": {
+                "Hyderabad": {
+                    "article_count": 2,
+                    "websites": [
+                        "news.google.com"
+                    ]
+                }
+            },
+            "websites": [
+                "news.google.com"
+            ],
+            "sentiment_dimensions": [
+                "cultural"
+            ]
+        },
+        "Tamil Nadu": {
+            "article_count": 6,
+            "regions": {
+                "Chennai": {
+                    "article_count": 3,
+                    "websites": [
+                        "news.google.com"
+                    ]
+                },
+                "Coimbatore": {
+                    "article_count": 1,
+                    "websites": [
+                        "news.google.com"
+                    ]
+                },
+                "Madurai": {
+                    "article_count": 2,
+                    "websites": [
+                        "news.google.com"
+                    ]
+                }
+            },
+            "websites": [
+                "news.google.com"
+            ],
+            "sentiment_dimensions": [
+                "cultural",
+                "agricultural"
+            ]
+        },
+        "Kerala": {
+            "article_count": 0,
+            "regions": {},
+            "websites": [],
+            "sentiment_dimensions": []
+        },
+        "Karnataka": {
+            "article_count": 1,
+            "regions": {
+                "Bengaluru": {
+                    "article_count": 1,
+                    "websites": [
+                        "news.google.com"
+                    ]
+                }
+            },
+            "websites": [
+                "news.google.com"
+            ],
+            "sentiment_dimensions": [
+                "cultural"
+            ]
+        }
+    }
+}

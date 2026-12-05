@@ -1,0 +1,76 @@
+{
+    "festival": "Sankranthi and Pongal 2027",
+    "business_outlook": "Preparations for the 2027 Sankranthi and Pongal season show intense demand in travel and entertainment sectors alongside administrative interventions, though agricultural data is absent.",
+    "opportunities": [
+        {
+            "region": "Vijayawada & Hyderabad",
+            "state": "Andhra Pradesh & Telangana",
+            "business_sector": "Travel & Logistics",
+            "opportunity": "High demand for travel, ticketing, and transit solutions across routes into Andhra Pradesh and Telangana, supported by the addition of extra trains on four routes.",
+            "supporting_evidence": [
+                "Early ticket scrambles and 'regret' status on trains from Hyderabad to Andhra Pradesh indicate high travel demand, prompting the addition of extra trains on four routes."
+            ],
+            "confidence": "high"
+        },
+        {
+            "region": "Bengaluru",
+            "state": "Karnataka",
+            "business_sector": "Media & Entertainment",
+            "opportunity": "Media, streaming, and theatrical distribution windows tied to the Pongal 2027 movie releases (e.g., 'Pocket Novel').",
+            "supporting_evidence": [
+                "Media and entertainment announcements originating here confirm major regional film releases ('Pocket Novel') targeting the Pongal 2027 release window."
+            ],
+            "confidence": "high"
+        },
+        {
+            "region": "Chennai & Coimbatore",
+            "state": "Tamil Nadu",
+            "business_sector": "Travel & Tourism",
+            "opportunity": "High demand for travel and transit solutions addressing severe unconfirmed ticket rushes on southbound Pongal trains.",
+            "supporting_evidence": [
+                "Southbound Pongal trains face severe unconfirmed ticket rushes."
+            ],
+            "confidence": "high"
+        }
+    ],
+    "business_risks": [
+        {
+            "region": "Hyderabad & Chennai",
+            "state": "Telangana & Tamil Nadu",
+            "risk": "Legal and regulatory penalties for businesses dealing in prohibited merchandise.",
+            "potential_impact": "Inventory seizure, arrests, and severe legal consequences due to law enforcement crackdowns on banned Chinese manja.",
+            "suggested_action": "Ensure all retail product pipelines completely avoid banned items like Chinese manja to mitigate severe legal and inventory seizure risks."
+        },
+        {
+            "region": "Hyderabad, Vijayawada, Visakhapatnam & Chennai",
+            "state": "Telangana, Andhra Pradesh & Tamil Nadu",
+            "risk": "Severe supply-demand imbalances in passenger transport.",
+            "potential_impact": "Unconfirmed tickets ('regret' status) which may cause consumer friction and dissatisfaction.",
+            "suggested_action": "Transport and logistics providers should review current high-occupancy data on southbound and AP-bound routes to deploy additional chartered or special services where operationally feasible."
+        }
+    ],
+    "sector_insights": [
+        {
+            "sector": "Travel & Logistics",
+            "insight": "Trains to Andhra Pradesh and Tamil Nadu experience heavy waitlists, regret statuses, and early sell-outs months in advance, prompting extra train additions."
+        },
+        {
+            "sector": "Media & Entertainment",
+            "insight": "Film releases such as 'Pocket Novel' have officially locked in Pongal 2027 release dates."
+        },
+        {
+            "sector": "Governance & Retail",
+            "insight": "Tamil Nadu has appointed senior IAS officers to monitor the production of free Pongal gifts, and law enforcement is cracking down on banned Chinese manja."
+        }
+    ],
+    "regional_recommendations": [
+        "Transport and logistics providers should review current high-occupancy data on southbound and AP-bound routes to deploy additional chartered or special services where operationally feasible.",
+        "Entertainment and media entities should stick to planned mid-January 2027 release dates while monitoring competing media schedules.",
+        "Compliance teams must ensure all retail product pipelines completely avoid banned items like Chinese manja."
+    ],
+    "evidence_limitations": [
+        "Lack of direct economic metrics, retail sales figures, or consumer spending volume data for the 2027 festival period.",
+        "Absence of agricultural input metrics, crop output estimates, or farmer sentiment data (agricultural analysis based on insufficient evidence beyond historical festival context).",
+        "Geographic concentration of evidence primarily around urban transit hubs (Hyderabad, Chennai, Visakhapatnam, Vijayawada) rather than rural market segments."
+    ]
+}

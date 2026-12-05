@@ -1,0 +1,780 @@
+{
+    "project": "Sankranthi Regional Intelligence",
+    "evaluation_date": "2026-12-05T04:51:48.631311+00:00",
+    "summary": {
+        "total_articles": 30,
+        "relevant_articles": 14,
+        "articles_needing_review": 0,
+        "low_relevance_articles": 16
+    },
+    "evidence": [
+        {
+            "state": "Andhra Pradesh",
+            "region": "Vijayawada",
+            "title": "Sankranti ticket scramble begins early in Hyderabad - The New Indian Express",
+            "description": "Sankranti ticket scramble begins early in Hyderabad &nbsp;&nbsp; The New Indian Express",
+            "publisher": "The New Indian Express",
+            "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVUprV1FHNEpCbWNQOXdEUHNVNU9WdTktSWV0YTJWZjRfMXhUdHZSNDBVUEp0MjQ3QkZHaXczUzVNakR0NGtUTWc3Q2NLUXpEV0t6cGZtMDZ3Y19OUFY0OFZqMG1yM1JadWFKSHQ0dUxaYTM1VVlqa2ZfdWtQa0FtN0lCd3Q5ZFZVVlhWX2tjUEkyTjhfUHlEczYxNE4yWWY1ZEdKWktaaF95QTQtZVFDWFZOb9IBwAFBVV95cUxPQXRWNEw1TGU3a2MxbmhabVRtNDBpWmE3QlluTV9tTEdHNk1DdjlINDVrc0FoYV9sNG8wQ2R2MXFQTXBuTlpmWi1tMmV1WGJZNnVLTlBlc0RxVFJ3NnJyN0NzUl9SbVNIZnlDUnF6eUhWa29IQzFnZjhwNWlyd01IdnFOa0gxVkFFZE1sVnlzRFJ1dmNLZ1NENzAyNURoLWVNbEhvZjMzb1lac1A1Rm9YQklUMUctc3VrM0xWME9iN3c?oc=5",
+            "published_at": "2026-11-16T08:00:00+00:00",
+            "search_query": "\"Vijayawada\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:11.461126+00:00",
+            "matched_dimensions": [
+                "cultural"
+            ],
+            "matched_keywords": {
+                "cultural": [
+                    "sankranti"
+                ]
+            },
+            "relevance_score": 60,
+            "relevance_status": "relevant",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Andhra Pradesh",
+            "region": "Vijayawada",
+            "title": "Sankranti Travel Just Got Easier! Extra Trains on 4 Routes, Check Full Schedule - RailJournal",
+            "description": "Sankranti Travel Just Got Easier! Extra Trains on 4 Routes, Check Full Schedule &nbsp;&nbsp; RailJournal",
+            "publisher": "RailJournal",
+            "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZEdJMWdRSlFkTVFOdi1Zc3UxeGZSenBZQ0NKNEtoMXowNkxvWlVSRG5JdVZRVU93bmkzcTJ4U0cwbnNuUF9SaVYzZ1JLTUJJdzRzTE5vWEtCcEpFOGJjWVotNnNKR2F0Ml9TM2ZweHZneHZINkVHMzVrQjV5UWpqaUpfTnBLQktuRVV2Y2E5UEZTRy0wcGJ3anRuYw?oc=5",
+            "published_at": "2026-11-24T08:00:00+00:00",
+            "search_query": "\"Vijayawada\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:11.461172+00:00",
+            "matched_dimensions": [
+                "cultural"
+            ],
+            "matched_keywords": {
+                "cultural": [
+                    "sankranti"
+                ]
+            },
+            "relevance_score": 60,
+            "relevance_status": "relevant",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Andhra Pradesh",
+            "region": "Vijayawada",
+            "title": "Sankranti rush fills Hyderabad trains, passengers face ‘Regret’ status - Hyderabad Mail",
+            "description": "Sankranti rush fills Hyderabad trains, passengers face ‘Regret’ status &nbsp;&nbsp; Hyderabad Mail",
+            "publisher": "Hyderabad Mail",
+            "article_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYlpMTC1sLUptTFVNWlVYNTRmNm4xQ0szenVmcVpPdnFzUkFfUFgyOXJFNENELS1udGtQZl92LW5EZmthUlUxd01KWENkRU5jUzJrUTdSVmZlVldUeE16c3J1Z3JVaVFRMTB0N1kxYmltQmZsNTV3WUdMaGRkZF9aaGJKeVV6QQ?oc=5",
+            "published_at": "2026-11-16T08:00:00+00:00",
+            "search_query": "\"Vijayawada\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:11.461433+00:00",
+            "matched_dimensions": [
+                "cultural"
+            ],
+            "matched_keywords": {
+                "cultural": [
+                    "sankranti"
+                ]
+            },
+            "relevance_score": 60,
+            "relevance_status": "relevant",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Andhra Pradesh",
+            "region": "Vijayawada",
+            "title": "4 Special Trains Announced For Sabarimala Pilgrims - Deccan Chronicle",
+            "description": "4 Special Trains Announced For Sabarimala Pilgrims &nbsp;&nbsp; Deccan Chronicle",
+            "publisher": "Deccan Chronicle",
+            "article_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU1l6Qk83eDM5R0U5cjB2c1ZXa2NYUWpJTDhGaWdZczh6VUN2cjdCMnBMY3NJWXMzS3htcTlkV3ZVUjJ4WWc0anllUFlHblJVcVFhY2NGSVhQVHlPNldpbk1Jc0p2MUFkQjNSRktFRmNQVmNvLUZtbGtXNkNQcVhDejdJUGVRcXNCVTZEZ1VLQldmcW1WejNWeW53TDhpSFBFWEVjVi1EVWpJR283UWEzQkRSYTQzdHJPLV95LXRfSUZnRlXSAcMBQVVfeXFMTVNZekJPN3gzOUdFOXIwdnNWV2tjWFFqSUw4RmlnWXM4elVDdnI3QjJwTGNzSVlzM0t4bXE5ZFd2VVIyeFlnNGp5ZVBZR25SVXFRYWNjRklYUFR5TzZXaW5NSXNKdjFBZEIzUkZLRUZjUFZjby1GbWxrVzZDUHFYQ3o3SVBlUXFzQlU2RGdVS0JXZnFtVnozVnlud0w4aUhQRVhFY1YtRFVqSUdvN1FhM0JEUmE0M3RyTy1feS10X0lGZ0ZV?oc=5",
+            "published_at": "2026-12-02T15:22:56+00:00",
+            "search_query": "\"Vijayawada\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:11.461456+00:00",
+            "matched_dimensions": [],
+            "matched_keywords": {},
+            "relevance_score": 10,
+            "relevance_status": "low_relevance",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Andhra Pradesh",
+            "region": "Vijayawada",
+            "title": "AP vehicle registrations dip over 6% as two-wheeler sales slide - The Times of India",
+            "description": "AP vehicle registrations dip over 6% as two-wheeler sales slide &nbsp;&nbsp; The Times of India",
+            "publisher": "The Times of India",
+            "article_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdWZaS0Y5QWpGdXFrSkdDbWt6blZicURNN2pzVjJmZEw4LVBTblotU1hIMmd1R21UcHdoeHN2c29lcUZGMWdWcHI5UldzaUFMdkttbzdpRDRINFJDaENKLXRlSWVSUXJ0Szd3QXp5ckpPQ3g4b0RKT0Y5djV2THpBTGVPbVVjZDUtU1RSdEFsc3BWdDBmNWptcWdFMXZCMzBkeXcwbGJWY0M5dW5kZjBuQ2tDamE5eUZYemxCcGhQYzM1bG9EeE9ObHc0bkZBdC1ZX1RSeE9Tb9IB3AFBVV95cUxPRmh1U005QWY3d25UVW51Zkt0XzhUYXgtd1F4dmI3R0hnQmhwa21yd05QV0tIdDNHZ3pWZnFLdVk5WjJ1ZkhfM2hac1hlUHowalcxVnRQQVN3N3dFRk9uekMweDZOeWZpUGpKaC1zM0ZnYlFGMEZKcGV0LU93QjQtZzhOdTZ2bTA3b2tjdjBDdGt3QmNLQUVkXzFPQlcwNkxXRU8zdjlyN2hBaUg0bFQtY09WY2p6dDAzYlhuWkktR0lpbHNWRXphTldPWkEwQW9fMDBPeVVpakc0R1o2?oc=5",
+            "published_at": "2026-11-25T08:00:00+00:00",
+            "search_query": "\"Vijayawada\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:11.461477+00:00",
+            "matched_dimensions": [
+                "business"
+            ],
+            "matched_keywords": {
+                "business": [
+                    "sales"
+                ]
+            },
+            "relevance_score": 20,
+            "relevance_status": "low_relevance",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Andhra Pradesh",
+            "region": "Visakhapatnam",
+            "title": "Science museum atop Kailasagiri to open post-Sankranti - The Hindu",
+            "description": "Science museum atop Kailasagiri to open post-Sankranti &nbsp;&nbsp; The Hindu",
+            "publisher": "The Hindu",
+            "article_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeXVkbFBkTVpULTdxOUtYbUZkSXh2Vy1UeE84ZDViUFd0UDJMR0xoNDRrVWk5QXVzVEJnQmJQejNranhGbm1WcUFJYnBPeWpNZmVCU0FZdkN2VEN2RmlnQVBkcGZBSVBIZ09sZk9FSEptbVF2Z3pnX053bk85LU14X1VPTHcyMFRnWXJpTnNhVkQxNXU3YmlOLVBYS0ZCUG95U3hPQzhnaEJSYXJNTWVJa1FXZ0tyXzJBWnFRYjF6c1ZRWnPSAcoBQVVfeXFMT1M3STJzMnNFZVFfaE5ESzRKRU4xbDZVY256R0ZFRFpHNTBvYkNZa003LTFNdnd5a01UNVJ4VkxwQ211MjdTRkNmOUVLYTBPOG5oWVQ2bzFGSzh3TFhGZHRWVUxoeEhLN0pSYzVvTHZDTHRSejJneGE1Vm1PNXNwVlFzQkFSamI0QU52bHQwTmRhVC01d1JHeUVFbzYycy10ZUJDeTJiZ1lPak5tYmM2WkV4QlVpSnlPNTBNbE90N1NpSkJ1YWh2UjhZdw?oc=5",
+            "published_at": "2026-11-26T14:33:10+00:00",
+            "search_query": "\"Visakhapatnam\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:12.566583+00:00",
+            "matched_dimensions": [
+                "cultural"
+            ],
+            "matched_keywords": {
+                "cultural": [
+                    "sankranti"
+                ]
+            },
+            "relevance_score": 60,
+            "relevance_status": "relevant",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Andhra Pradesh",
+            "region": "Visakhapatnam",
+            "title": "Two-months ahead, train tickets to AP sold out for Sankranthi - The Times of India",
+            "description": "Two-months ahead, train tickets to AP sold out for Sankranthi &nbsp;&nbsp; The Times of India",
+            "publisher": "The Times of India",
+            "article_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRDNUOFhJbEZHdl91UlNDQlh5cEFtdzVPcEYwX0UwVHQzNW55dlNfdGZEMkRzeWljSnFwQ3V0cGJZZ1dDZk1POW5IZ29YakdKTjdoaF9QaDluVWJLQy1fbFpnUV9faHdSYnVDdktJOFlreDI0V2JsNGZoaVdMZVBJcnF2bXp0M1prWm1rY0FjcWUwbHdRTDdFbWJnMGlEaExpLVV4RlRMeVM4RHhZSEZMTTNQODBjcTJ2RnBRbWVrbXJNVWZQX1ljVXBWNWFIN0tDdnkw0gHYAUFVX3lxTE12SHVsOWpwMldLeENtWWVkYXlNdjdoSUxqMWRGOEZLSURjNS1SWnFIRGd0UUVVSGxBZEVrX3NmWHFFOFRnU2RqZG5jRk9yVHFYSm10NXhmZXFCYU1ZeVZHbkdfN2pUMmlSdHpRdnJrNHJMX0J0LVB2OHZ1clBhNXRQTEdkblcyRWl4dTB3R0E5SDVCVlk2eWxHUW42aUhiTFZLN3ZIUUQwYVVGNkZ5U1J5Z0VrUXpGQmhXOWVuTExvNWYyakpIWDJuVUNOalA3cXdUZ1pkR2R0Xw?oc=5",
+            "published_at": "2026-11-12T08:00:00+00:00",
+            "search_query": "\"Visakhapatnam\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:12.566670+00:00",
+            "matched_dimensions": [
+                "cultural"
+            ],
+            "matched_keywords": {
+                "cultural": [
+                    "sankranthi"
+                ]
+            },
+            "relevance_score": 60,
+            "relevance_status": "relevant",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Andhra Pradesh",
+            "region": "Guntur",
+            "title": "Special trains added for Sabarimala pilgrims via Guntur - urbanacres.in",
+            "description": "Special trains added for Sabarimala pilgrims via Guntur &nbsp;&nbsp; urbanacres.in",
+            "publisher": "urbanacres.in",
+            "article_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YajNEVEJGaW04UU5hdjFzWEsxVHB2T3R0NEpiUWJiN29PMUNSMXBDSHhwbGJCTzJscXdCcmFyMTU4X3hwZk9KWEVSa0IxZnhGYlZUX3ZBeElHRS1VZ1drZXE3dnoxMGlYbmZVVWt5U2tocWlTdHE4Qw?oc=5",
+            "published_at": "2026-12-02T15:39:45+00:00",
+            "search_query": "\"Guntur\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:13.520127+00:00",
+            "matched_dimensions": [],
+            "matched_keywords": {},
+            "relevance_score": 30,
+            "relevance_status": "low_relevance",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Andhra Pradesh",
+            "region": "Guntur",
+            "title": "Chiranjeevi's 'Kaaka' locks key distribution deals for January 13 release - Telugu Cinema | - Telugu Cinema",
+            "description": "Chiranjeevi's 'Kaaka' locks key distribution deals for January 13 release - Telugu Cinema | &nbsp;&nbsp; Telugu Cinema",
+            "publisher": "Telugu Cinema",
+            "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1RpX2g3NmI5QXI5QU5CTEU5UnRaZW9DU1d3NFBseDVZX1BBb0ZINlA3TFlLQlVheFJBYi1VRnVYN1R2WFUwdTBsU3daeHFqcEJFQUptNU1QR1lfNTZNUmxMX1hMWE85b0k3akRSa0dqWDJpNEw1QmtnUWhLVzh3eUJ1Qkg1aUI5bnFWQVFpZnpCQnJrUWF0eVYxbk1IdVJZaEHSAacBQVVfeXFMT00zQ0xqQkZpakRBVWFEV0ZvT21RYTI0UTk0aDFJVXNuWjVFZVJJcmx0VHJCQU1rcFE4NVUyTE1pVXNVbGZNbUc3TGVJSGFkdHNObVZUNzRYNVAzMEdwUF91UjFQMzJYLVE1RENPdUNwV3BVUG1FRnByVTZPeGhUbzdxSVBCVklXS2NESGJ4Y2JjWlljT0NhU2lwQXZGNEluNDZldXVQZXM?oc=5",
+            "published_at": "2026-12-01T11:10:00+00:00",
+            "search_query": "\"Guntur\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:13.520152+00:00",
+            "matched_dimensions": [],
+            "matched_keywords": {},
+            "relevance_score": 10,
+            "relevance_status": "low_relevance",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Andhra Pradesh",
+            "region": "Tirupati",
+            "title": "SCR adds four additional trips to Jalna–Tirupati special trains in January - PropNewsTime",
+            "description": "SCR adds four additional trips to Jalna–Tirupati special trains in January &nbsp;&nbsp; PropNewsTime",
+            "publisher": "PropNewsTime",
+            "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmtuQWQyaW9EU2JBbUtYeTU5N1RpemNldTdPNzE1SW9rMmFIMjliNWhXTEswczYxZU5pZWtYTldORUVhaGVQck9jaXRoZ2xMYVhibkd5eDRfZnNXdmpHNnlmX2x6WFA2YWR0dXdtb003c1RaV1RSakNfM1VTNkduN21lLWVyMkF4Mk5ZZUc2dlMxcGxQVTN3Si1oWWd0enVnc0dPTEczcXRfNDFnaVZMS3IwUkdfVW9NTWhjQ1BnOV8yWXRi?oc=5",
+            "published_at": "2026-12-02T21:01:17+00:00",
+            "search_query": "\"Tirupati\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:14.920718+00:00",
+            "matched_dimensions": [],
+            "matched_keywords": {},
+            "relevance_score": 30,
+            "relevance_status": "low_relevance",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Andhra Pradesh",
+            "region": "Tirupati",
+            "title": "​​SCR adds four trips to Jalna-Tirupati special trains - The Times of India",
+            "description": "​​SCR adds four trips to Jalna-Tirupati special trains &nbsp;&nbsp; The Times of India",
+            "publisher": "The Times of India",
+            "article_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX2lUQ1ZvdkRPZGdMRFJjM0FGVDY0N2h0Z05GRFhYelZDYnYzd2pnMTRxLVEzNklfR0xkUlpfMi1TNVVVby1feTFqeUV1UUphSWpUdEFsNkRRNXplcFlkaURNMmRuSVZLZGNzT3A5bzFKTXlWX0F5TDk4TXBZRUVfSE5PdHREazZXcnZ1bzJWN0loVEF1dmcwZjJ2cFdCbFZ5UThoQXM3UWhURTdOLVlRNHpJNmtZTmFLX2EzN0kxNTZPYW5yOU1ZaXVB0gHPAUFVX3lxTE56TW5TOGw0a1BVNXJzSXNxMzhEZUk2bk5obGpqMVpnczJ3YThRQXd2VGRCNngzYmdkcTl6NzA4enhWMWQ5OU5ranFuUGhfN21nTHNZWkNYeUFaU2xTNUc3YkExR3FZNHNFS1UtR3ctemh5ZUJ6dDBwdlFGMFh2aDJDSUFjNXdqRWFweXhSckJZYkVGNDFWWkoyVG96VDJpUlZKNlV6WGlnRS10RWxkQ2tNNmoyeTh6cjhxTVM4ZWYzRnhsdGJ4cVZqQnRoOFF6VQ?oc=5",
+            "published_at": "2026-11-28T17:41:00+00:00",
+            "search_query": "\"Tirupati\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:14.920804+00:00",
+            "matched_dimensions": [],
+            "matched_keywords": {},
+            "relevance_score": 30,
+            "relevance_status": "low_relevance",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Telangana",
+            "region": "Hyderabad",
+            "title": "Two held for selling banned Chinese manja ahead of Sankranti - The Hindu",
+            "description": "Two held for selling banned Chinese manja ahead of Sankranti &nbsp;&nbsp; The Hindu",
+            "publisher": "The Hindu",
+            "article_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdWJsS2Qxc3doN2oxYlNmX0FTdDloS1NZbTVyN25rLTRXbWlTMndSc1U2b1JGYlJEdlZfcWVYSFdWNEJ4SVBnbGdnZzlXeGo2Y1pZT2szZjNoeHI4WVNQdTdrTWxEUXpvY0lFNER1NThqbVMyRHYyTUdZSFFWTklWMVVXTEJUeGxrbzFnSlNXeDdVbG9LM2ZISFNlQlh4OU5pOVdtblYwNzJYSTBsbDk2dHlMbDlHYVBfMlR5Ny1UMm1oWlpibkJMWlJZZFRTdnPSAc8BQVVfeXFMTnVibEtkMXN3aDdqMWJTZl9BU3Q5aEtTWW01cjduay00V21pUzJ3UnNVNm9SRmJSRHZWX3FlWEhXVjRCeElQZ2xnZ2c5V3hqNmNaWU9rM2YzaHhyOFlTUHU3a01sRFF6b2NJRTREdTU4am1TMkR2Mk1HWUhRVk5JVjFVV0xCVHhsa28xZ0pTV3g3VWxvSzNmSEhTZUJYeDlOaTlXbW5WMDcyWEkwbGw5NnR5TGw5R2FQXzJUeTctVDJtaFpaYm5CTFpSWWRUU3Zz?oc=5",
+            "published_at": "2026-12-03T13:55:56+00:00",
+            "search_query": "\"Hyderabad\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:16.098099+00:00",
+            "matched_dimensions": [
+                "cultural"
+            ],
+            "matched_keywords": {
+                "cultural": [
+                    "sankranti"
+                ]
+            },
+            "relevance_score": 60,
+            "relevance_status": "relevant",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Telangana",
+            "region": "Hyderabad",
+            "title": "Two held for allegedly procuring, selling banned Chinese manja ahead of Sankranti - Telangana Today",
+            "description": "Two held for allegedly procuring, selling banned Chinese manja ahead of Sankranti &nbsp;&nbsp; Telangana Today",
+            "publisher": "Telangana Today",
+            "article_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXMTFyTEMxOXo3LTc0bE4wR0wzTFFZbnZBUEh6aU5BTDJWblRJZ21tVXg0X2o3M1JwUC1fWHl3ejdlTDN6Q1RTanhhbjlRQWxjLU9MZnBGTEF3S1JBUENjNU1Sem1SODVXV2tEU2RoNTU2aW4xdlNv?oc=5",
+            "published_at": "2026-12-03T14:39:13+00:00",
+            "search_query": "\"Hyderabad\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:16.098123+00:00",
+            "matched_dimensions": [
+                "cultural"
+            ],
+            "matched_keywords": {
+                "cultural": [
+                    "sankranti"
+                ]
+            },
+            "relevance_score": 60,
+            "relevance_status": "relevant",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Tamil Nadu",
+            "region": "Chennai",
+            "title": "Pongal rush leaves passengers without confirmed tickets on southbound trains - ET Infra",
+            "description": "Pongal rush leaves passengers without confirmed tickets on southbound trains &nbsp;&nbsp; ET Infra",
+            "publisher": "ET Infra",
+            "article_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU25EMG5TRDlra3BoYW5YLVE3bmFDTnU5RnZrWTJBTFd2dGxpa0tlaURPWFRaOFYyV3RFd2JTQmdfeFVqbWN3MW45WnRHNzJfLUdpMmR4a1Zzc256UU9MTmN6ZDZRMTkxRURXekVpWFNwTHRSbkl6TTdKd1dQUHpjQ3B2eEltMldpaEpRUDVWT2Q4aGxXN2JQZm1XWGhCR2VvYnItc0Q4cUFQRnNaNFhNSVNyZDhzcjFua25MZlpGc3o4R3dtdXNhUERPUHpfTExvVXU4WGlWdzliWk3SAeABQVVfeXFMTmFJVnNYTU9MLXV6eW9RMGpjVkpjeEhIZG9oSldoRW1rNVNfYTVXdGRvYk5hUGRxV3o2QUJwTVFMQWtCbUtEc195QW5yYWdXaDhYOThBZkdqSXRTLWZPaHFhbXlnQWIxSHUyMzZHUzZtT2ZLTDA5ZExqTFBDeG45U1RxZkpkUk1XQl9lT3FWYi10cmRQSjU2R1hGaVF6amhXVzYyeGVNODFSVm9Gc1FJVlJRYkFDTFhtSjgwSEJnV1JvVDRFRl9iRGhNTmg2c3RZZWJMWUtJZlc0cEtUVjFGbEQ?oc=5",
+            "published_at": "2026-11-17T08:00:00+00:00",
+            "search_query": "\"Chennai\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:21.207940+00:00",
+            "matched_dimensions": [
+                "cultural"
+            ],
+            "matched_keywords": {
+                "cultural": [
+                    "pongal"
+                ]
+            },
+            "relevance_score": 60,
+            "relevance_status": "relevant",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Tamil Nadu",
+            "region": "Chennai",
+            "title": "Two held for selling banned Chinese manja ahead of Sankranti - The Hindu",
+            "description": "Two held for selling banned Chinese manja ahead of Sankranti &nbsp;&nbsp; The Hindu",
+            "publisher": "The Hindu",
+            "article_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVlpDWU5zUnhSM3hMZzIyZXl0NzNfNnBGckhUVXdyRDRUSTE0N1AwLUFlb1I1QW5RbGg5dEVkcy14OEZONzllZU5ERUllQXhKblFEVVktWlpJZ2hIMnYzR3RfNlVGeWJ6Y2o0WGhxNW5LTW94aDE1Q0ZUQVBqb2hCYTJzWGRuVzExUlE2cUR6dkVvd01RMlhneWNZZi1oZ0UwNy1kRmpOVWRlU1VQa3FsZjdsT3M5STI1RFVzNVdGTWRyREpjWjhyOdIBzwFBVV95cUxOdWJsS2Qxc3doN2oxYlNmX0FTdDloS1NZbTVyN25rLTRXbWlTMndSc1U2b1JGYlJEdlZfcWVYSFdWNEJ4SVBnbGdnZzlXeGo2Y1pZT2szZjNoeHI4WVNQdTdrTWxEUXpvY0lFNER1NThqbVMyRHYyTUdZSFFWTklWMVVXTEJUeGxrbzFnSlNXeDdVbG9LM2ZISFNlQlh4OU5pOVdtblYwNzJYSTBsbDk2dHlMbDlHYVBfMlR5Ny1UMm1oWlpibkJMWlJZZFRTdnM?oc=5",
+            "published_at": "2026-12-03T13:55:56+00:00",
+            "search_query": "\"Chennai\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:21.207981+00:00",
+            "matched_dimensions": [
+                "cultural"
+            ],
+            "matched_keywords": {
+                "cultural": [
+                    "sankranti"
+                ]
+            },
+            "relevance_score": 60,
+            "relevance_status": "relevant",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Tamil Nadu",
+            "region": "Chennai",
+            "title": "A stitch in time: Chennai tailors embrace festive rush - The New Indian Express",
+            "description": "A stitch in time: Chennai tailors embrace festive rush &nbsp;&nbsp; The New Indian Express",
+            "publisher": "The New Indian Express",
+            "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc1I2SUp4T0lFMTQ1WS1nWUV5Y1VtYTN1aE44Y1lHVVg1VUNnTENhZ3JlWXRnal91U3BNUW5DRkl4bU9nMzF6MlZuSzNFa0h4SXRyR0lOOWhkd3YwdlFCZzNyV1JIekdYQWhSaE12bUc4c1RTdWpyajJFeVBtSExoOWEtRkFDUGRuVm8wVWlyWUp1MkEzUWRGWV9VYlE1YlhKMXhLSV9ZTWlwN1d3VjNvVlJ6VdIBwAFBVV95cUxOUFo0THhEZFU2cGl2V2lidy1aMnAxV3pjVzU5ZEdRWFllQmZ3RVl0QW84c015a2pGMnZDNFl4R0NuTy12ODVIc0pJXzBqUHFUckxabktQbkFkQjd3TjFLa1gxcG10RVZUYWx6YkVnYzNxMk52Z21WSEQwNTRRRjNqSXBSQW50RFlmZllxcjFMelJzUnlpSHNrS2xoWWNwMkpqcXFxZkIwcGVfaExCZnFXWTJVTldxMEJtbDVXNlQ4aXk?oc=5",
+            "published_at": "2026-11-05T08:00:00+00:00",
+            "search_query": "\"Chennai\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:21.208009+00:00",
+            "matched_dimensions": [],
+            "matched_keywords": {},
+            "relevance_score": 30,
+            "relevance_status": "low_relevance",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Tamil Nadu",
+            "region": "Chennai",
+            "title": "Revanth Reddy’s Praja Balam tour after Sankranthi - The Hindu",
+            "description": "Revanth Reddy’s Praja Balam tour after Sankranthi &nbsp;&nbsp; The Hindu",
+            "publisher": "The Hindu",
+            "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcTc5YnRBYUNaUlF6bk12R2xnNDdJa2dDTU92VkFrRk8wTG1pUjBkVm1Ual9zTmNWeWV6eHBxSk00NkVhbk9IU1pZZkZHTzVYamVuanEzY1A0RnRPNy1rZnhDaWtpOTM2X3k2Mmc2UEFfRFlXd1ROSS1xVW5NeVdBazJTbDV6SnVRbEkxRk5NaVp1NW1mRE11VXJzZVFGSkd1anhyN1VIWEpzUVRtNHFvRVlHY1p0dTEx0gG_AUFVX3lxTE5lQjZnOUlscER0S0VYZUotc3BGZjNYQXhNQk9tUXU4Q3E0T25MVE1rb1IwOW5EVFpKUzY2ZjlZeVV3MmZJT2NreERnbHhyME1yRlFGNGtDTUstRzh0NDBDTEpkQUs4ellaWE5ILVQ2SWQxU241eHVyU05na1dqZHVNNTF2NU5TQkNtWVZ1bFVnNHNnWkpTMjBoY3NQR0RvdlZGLTkzaXFHR1piTjdOUktLcXBOMWI2R2F3Wko0Zmlv?oc=5",
+            "published_at": "2026-11-07T08:00:00+00:00",
+            "search_query": "\"Chennai\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:21.208043+00:00",
+            "matched_dimensions": [
+                "cultural"
+            ],
+            "matched_keywords": {
+                "cultural": [
+                    "sankranthi"
+                ]
+            },
+            "relevance_score": 60,
+            "relevance_status": "relevant",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Tamil Nadu",
+            "region": "Chennai",
+            "title": "Aasa Aththaan: Wamiqa Gabbi sizzles in first song from Thiagarajan Kumararaja-Vijay Sethupathi's Pocket Novel - Cinema Express",
+            "description": "Aasa Aththaan: Wamiqa Gabbi sizzles in first song from Thiagarajan Kumararaja-Vijay Sethupathi's Pocket Novel &nbsp;&nbsp; Cinema Express",
+            "publisher": "Cinema Express",
+            "article_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRlJ2TngtU0QwTFlCVlV0RzU2NjlPdzZTamNISW4xTTV0MV9xT2czM2FLYjBaRV9KS0YzdV9qRHBFd09ranM4dHFNcG9Yc1B0dUlaSkF1dTB0ZmlQRXp2OXdkRGFCUXE2NU9kMkdsdlgzOVRqRTRzVF9jaFMxUlNKSGEwRnRSV242dEUyZGZqc0lzRHQ5TUd5ZUxKYTZRblJwelJfLW9CeHNaUlJ2X3ViRFFpWks4cng0ZEttV3BIaTFORmVWTUM3cE0ySkdlTktoVmVTZ2dKa0R2NnFyU2dlUk5RbG44SnhLV3dhbkJYamROZ9IB_wFBVV95cUxPSmxiQlBtUGhxZWhhUjRrX2sybUdENFFGODI0UUROVFd0MWh3eDlBeG0zenhtaVVWY3ZzbTZnRnJEMzU5dUFzTllDSDdIWjNsc0MtYl9MUFB6bXFrMG8zOEpPSXdIN0ttU2tmVER3SkRDRFFYVllVWUp6OVVTQ1ZuNGR4dGpDT193NlZ5bzA4Q0ZoU3Q3NE1MLVdWZ0VROEtMVXZPT3FrZUYxc005ZnJIcjdycEdoSWpZWEVFbk15cWRlUU0tQ3NGT2VTXzRwWWg1Qm11alg5UXBCZHFtTHgxeEt5QlRlN1pwRFhvMkFPTkVSSkNQS1RIY1ZBVkF0UEk?oc=5",
+            "published_at": "2026-12-01T13:34:41+00:00",
+            "search_query": "\"Chennai\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:21.208069+00:00",
+            "matched_dimensions": [],
+            "matched_keywords": {},
+            "relevance_score": 10,
+            "relevance_status": "low_relevance",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Tamil Nadu",
+            "region": "Coimbatore",
+            "title": "Solar integrated bus terminal to be fully operational soon, says Minister - The Hindu",
+            "description": "Solar integrated bus terminal to be fully operational soon, says Minister &nbsp;&nbsp; The Hindu",
+            "publisher": "The Hindu",
+            "article_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLXhzVldnZDFGN0JuVVE2M2NJVWZkNy03SE0zMTM4d2xlNG1GYmRUTzJTb3ZFcXU4MkpvQmpVLVVtZ201bTVOSy0yZUpRTTRJVnp5RVJya2t4MHJUNXZkTnpiWmdYVmtvamVRRFRPQ2hXbDRzZm4wY3Z0bGJHb1FRdUpvaTNKUEtiRUM3cXdkNklPRGFTdnpuYmJQdGVKbU44RUhkWjQtSEpWdmxmWDk5d3lhRVBqN2FiOERzQjd3MDdvVFY1cGlRVGRBWUxtQVRfTnFZNV9hNNIB3gFBVV95cUxNYzJ1M3lQUTRiUi0wOFdNaHRsQl9UcTFVeEFia0xNNGFWalc1dms3a0NkeXlwRWhjN3RSM1JrNnVMRzJsay1iZlR0bVZKQzI3aHJxanNLUXJHVFBoLUp0RVpDRzFzeVRmNEh0eGwtMDFjYVVpNlRCS3BURXBPalpJQ204aHJRcERYMVo2cG0xSERjc2ltSU9NaUJ1U1Y0UzJUZS01WlN3ajFrN1pMZnhJV0lsRUx5YlExT3ZrSjFjRW4tUm9XaldwUllSTGE4N3hjT3hkQ0RsREFLYnlTRVE?oc=5",
+            "published_at": "2026-11-27T10:30:11+00:00",
+            "search_query": "\"Coimbatore\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:22.541947+00:00",
+            "matched_dimensions": [],
+            "matched_keywords": {},
+            "relevance_score": 10,
+            "relevance_status": "low_relevance",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Tamil Nadu",
+            "region": "Coimbatore",
+            "title": "Shallot @ Rs 200/kg, garlic Rs 350: Price cooks Chennai - The New Indian Express",
+            "description": "Shallot @ Rs 200/kg, garlic Rs 350: Price cooks Chennai &nbsp;&nbsp; The New Indian Express",
+            "publisher": "The New Indian Express",
+            "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd2JCWVJpWFNyaTI1YlhwNGQtZHNyUEphdUlyX1Vkb3M5VWNMcjRkOHdNQkt1N3lDdzhHMnBBQmNYMmpqN1JEOHgwblJhdVZoeGs4dHkwdWhhOGp3Y2YzamkzeUZlRjNiZFI1TFdJN2hxVVp2WjZBSGVpYldPTXFZUUI2MDdoVjk3dUw3TU14M0MzLVNqbzc1YUFWUXVvZHd4N1ZqWHZPV2VPWU9QQkR30gG8AUFVX3lxTE9aSUdJUU1XSHF3SDN0RGRXcHp5Z2FncEx0WGVTdWR5dkdKQVI1YXJkR3pqaWZwa2JGTVJqSTgtaEtwTFUwa2ZRRlZmMWV1b0x5QmR0WGJydWJHTWtMT0ZFWXdZTTl4WFdqTTE3WlJBbExSTGk3STBWYmRoRUtua0Rac1Q3RzRLaWZTX0RNUkZYZzQxeVRzWFFuUmUwZ0FSa0JIR3h5b1F6ZUhLUFFSMkd1Nkl4T0g0VzRuaTQ2?oc=5",
+            "published_at": "2026-11-19T08:00:00+00:00",
+            "search_query": "\"Coimbatore\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:22.541969+00:00",
+            "matched_dimensions": [
+                "business",
+                "agricultural"
+            ],
+            "matched_keywords": {
+                "business": [
+                    "price"
+                ],
+                "agricultural": [
+                    "rice"
+                ]
+            },
+            "relevance_score": 30,
+            "relevance_status": "low_relevance",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Tamil Nadu",
+            "region": "Coimbatore",
+            "title": "TN Appoints Senior IAS Officers To Monitor Production Of Free Pongal Gifts - Ommcom News",
+            "description": "TN Appoints Senior IAS Officers To Monitor Production Of Free Pongal Gifts &nbsp;&nbsp; Ommcom News",
+            "publisher": "Ommcom News",
+            "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUm9raFZ5LXFFVEVzaGNmbEtDMkNnTlFsUXhXUE1DN0NXTGM1TTNPeU9aSW15NS1wRTREOVc4eWE1bF9YQWRBUjJGVGZ3cUp6UEFFcVp3Qm9nOU9Xc3Yxc1lGdUQ3Ujk0N1dwamFTVFluUkJjc2F6dURBRkxwM0RjMW1iZU42TTh6Yk9XTC1wdFBwQThKTGx1b2IwRWNSUkNidGdxY0tkek1pY2NBekE?oc=5",
+            "published_at": "2026-12-04T06:26:22+00:00",
+            "search_query": "\"Coimbatore\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:22.541982+00:00",
+            "matched_dimensions": [
+                "cultural"
+            ],
+            "matched_keywords": {
+                "cultural": [
+                    "pongal"
+                ]
+            },
+            "relevance_score": 60,
+            "relevance_status": "relevant",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Tamil Nadu",
+            "region": "Madurai",
+            "title": "Pongal | Harvest Festival, Rituals, Tamil Nadu, India, & Rice - Britannica",
+            "description": "Pongal | Harvest Festival, Rituals, Tamil Nadu, India, & Rice &nbsp;&nbsp; Britannica",
+            "publisher": "Britannica",
+            "article_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jWjhBRkJjQmQ0M1U5eTA5cWljM0VKNzRWU2c1YVVEVlg3V0pENUk5R015VWdOQ2lRWTQ1ZEZOcDZsc3doNVNfUVdTZDV3c29m?oc=5",
+            "published_at": "2026-11-12T08:00:00+00:00",
+            "search_query": "\"Madurai\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:23.863564+00:00",
+            "matched_dimensions": [
+                "cultural",
+                "agricultural"
+            ],
+            "matched_keywords": {
+                "cultural": [
+                    "pongal",
+                    "harvest festival",
+                    "festival"
+                ],
+                "agricultural": [
+                    "harvest",
+                    "rice"
+                ]
+            },
+            "relevance_score": 70,
+            "relevance_status": "relevant",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Tamil Nadu",
+            "region": "Madurai",
+            "title": "9 best places to visit in India this January - Condé Nast Traveller India",
+            "description": "9 best places to visit in India this January &nbsp;&nbsp; Condé Nast Traveller India",
+            "publisher": "Condé Nast Traveller India",
+            "article_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdVNiNjRMc0xJdmdNem9ZY0VmY2w3RjRxblJwbEMtWDh0ZHFRa2pjVnJVWWhsX0pWQVdPZDFoMUlWTTh4ejg5Xy1HX3VCSFJQS1pMck5mbkVhNmJ4N1A4ZU1pUHFjeC1DMVIzZjJNV2pSXzRsV2VLdmx1LVZTZnpIOVNfMEI?oc=5",
+            "published_at": "2026-12-02T09:15:57+00:00",
+            "search_query": "\"Madurai\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:23.863613+00:00",
+            "matched_dimensions": [],
+            "matched_keywords": {},
+            "relevance_score": 10,
+            "relevance_status": "low_relevance",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Tamil Nadu",
+            "region": "Madurai",
+            "title": "Man killed for pelting stones at jallikattu bull in Avaniyapuram - The Hindu",
+            "description": "Man killed for pelting stones at jallikattu bull in Avaniyapuram &nbsp;&nbsp; The Hindu",
+            "publisher": "The Hindu",
+            "article_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbUM0em1HT1VfM0pGMTk5Mk9RZk9KbkxzenlheWNMb0VCTjRhaXFya05LdG1VMzZMT0g1QjZTamlEVEY1OTE2MlRnZVAxMENFaFA4ZDc4VlZUa1pYczdwRHVaTFFaNS1mWkFoel8zQ0lXNEFfVWtWODJDbDY1MjNKX1RXUDZyZGZWSjhMNjNYZ0xTYmppMFBRbHJkX1ZCaHVGRHJfX0s2WjQxSEdYcUxFR3pPeU9Gd3lQMjlIek1QVXhwREZoRW1GdtIBzwFBVV95cUxNZXc5QWpWaFJ5Um1IVnNkTFFzSmQzVFE2cXppUGdEVi1neXVtaE92Smc0X0hYd2QzNVJrUkhtN2FYNFRPaHhXZDZfaVdpbUdDZXpka0Y5OTRrd2k0N2NEV2VBVVE5RzUxVmlpSGQyeTMwVVoyN2t3NjRLd2QxVlo3bG5XNU9lV2V0cFVwVWxiZHh5S0J6UTV5c1l3NS0yWEFXNW1OXzFZUW9PM0lHM2VITmlmMkEwZnRxRVlHYVlqdnJMaFdDWWx0WFBnczZQVUk?oc=5",
+            "published_at": "2026-11-22T08:00:00+00:00",
+            "search_query": "\"Madurai\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:23.863639+00:00",
+            "matched_dimensions": [],
+            "matched_keywords": {},
+            "relevance_score": 10,
+            "relevance_status": "low_relevance",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Tamil Nadu",
+            "region": "Madurai",
+            "title": "Dhanush: I cannot remember a Diwali or Pongal without Solomon Pappaiah - Cinema Express",
+            "description": "Dhanush: I cannot remember a Diwali or Pongal without Solomon Pappaiah &nbsp;&nbsp; Cinema Express",
+            "publisher": "Cinema Express",
+            "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUU1BYkdhTjdJa1hQM1gyY0UyMGVMNGRFX2NoenVjTTJtMmtQanh1eUxsd1c5WW42YjN6bDJCMVBPajk3VndKRkx0cGlXN3lnRFNBejY5bjR3V3lkTFFGNjJJZ0g1ejVfUGZmcXZaTVFXbEJXSXpjTlBjV1RlRUtWdUN0TUoxbnFlWVlpaFRuRHh4N21TSE5qRGFQR2pJdGRqZ25IcDBtLVFnZXgwQzVSeTc1Q0Z2aDhlcEc1YmxkONIBzAFBVV95cUxNZG1ITWlGRVZ5bE9qWkR0TERwUDJxbTRsLV9GUW9tbmtNSXN1RENyQzhvYTF5TTdnWWk5NmZ2akhVVERRYTJLcnV0MG9fMElTeHNUd1hnSHFSOVVEVENicmlEaU44ZW94SHhLZE9fclVNX2JzVmpQQ0QxYjFjdWZ6dEk2a0hhbkJDY3Mzdmcxd0JkYWhEMkUtc2hsYkpyZWtOTW9tOW1hTlM2TkZ3alo5RmZseEpYRHZUZXRubVlJUERGSGt0QlctRFI0aWI?oc=5",
+            "published_at": "2026-11-08T08:00:00+00:00",
+            "search_query": "\"Madurai\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:23.863691+00:00",
+            "matched_dimensions": [
+                "cultural"
+            ],
+            "matched_keywords": {
+                "cultural": [
+                    "pongal"
+                ]
+            },
+            "relevance_score": 60,
+            "relevance_status": "relevant",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Karnataka",
+            "region": "Bengaluru",
+            "title": "String of deaths; no enforcement, no accountability - NEWSTRAIL",
+            "description": "String of deaths; no enforcement, no accountability &nbsp;&nbsp; NEWSTRAIL",
+            "publisher": "NEWSTRAIL",
+            "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10NV9zR2ZRY2NyYm9KVlZXUnBaMDcyUWYxcEdnLVVRMGVEc2RJQVZIMGJibnUwUUJ5NlR0c0dEM09uUmVHVVJhQ2w5NmFwUEFFS0g2VTZlQ1o?oc=5",
+            "published_at": "2026-11-26T14:08:47+00:00",
+            "search_query": "\"Bengaluru\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:30.734909+00:00",
+            "matched_dimensions": [],
+            "matched_keywords": {},
+            "relevance_score": 10,
+            "relevance_status": "low_relevance",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Karnataka",
+            "region": "Bengaluru",
+            "title": "Thiagarajan Kumararaja and Vijay Sethupathi’s ‘Pocket Novel’ locks Pongal 2027 release date - The Times of India",
+            "description": "Thiagarajan Kumararaja and Vijay Sethupathi’s ‘Pocket Novel’ locks Pongal 2027 release date &nbsp;&nbsp; The Times of India",
+            "publisher": "The Times of India",
+            "article_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUk96OVgwRW44WjZ3TjVrSmpyb3p3TlB6bVB6NEE3REQ5eW12ZjF3Qm05V1ZjMUUtMmdadnFCR1BWUnhzeE51cUpJRnp5TlRwR2VmWUk5Ym5KNGpGcG5FRV9KbVdES0RjSm5GZnlqdVBWUVI3NmhtdkRKNDN6LTVja0dBWE9LUTR0Ym03Mm1NaHFVSjQ1bTJGMmdFTlFUTGF5SWRHbkxaY25vYTF2cEtzNkluQlN5b0p5S2Y1UVZCZDZleFVRV055ckxJSVpXU3NnUHJCam81OW10TmxVa1hNUDNoUU5IaUNXZ0M4dXZPN1prYzM2cDN2dmFIWm9PRHRlNG9hN1FWblVZR0RDX2JV0gGUAkFVX3lxTE5UQlRKZk9PSWd5Ujd6azFwR2Z1WW1teHBrSFUySEpKYXVWOGFReDhSSmNRWldIaUlQWDM4anE3d1RDZWl3dDBScDk1Qm14OTlaZDE2TVB6S3NWcTU4OGZlYmRKa0QyX0FjNW5aMFc1TGpTbzdpbjVaR2d6VVpBOFFNRWduRXlZS2tfdGI0VkpqNkdPckRmeWI2YWhPYVF0NXJoVU1TM2RRVndwV0lmbW8ycFZNMjYtWFlZcEozMDBWWXh6X2ZPZnlnR1JPeE5sZEJoYXFqa0xIZ3pnbElOSS0zdVo5RjlfZnhpd2dRWlRhMlF2Nm9QRFROalZhOUtEVGROLWllWExhdmgwdTY4U3Q2QnNaQg?oc=5",
+            "published_at": "2026-11-06T08:00:00+00:00",
+            "search_query": "\"Bengaluru\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:30.734975+00:00",
+            "matched_dimensions": [
+                "cultural"
+            ],
+            "matched_keywords": {
+                "cultural": [
+                    "pongal"
+                ]
+            },
+            "relevance_score": 60,
+            "relevance_status": "relevant",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Karnataka",
+            "region": "Bengaluru",
+            "title": "Why Were 26 Flights Affected By Diwali Firecracker Smoke In Chennai On Monday? - ETV Bharat",
+            "description": "Why Were 26 Flights Affected By Diwali Firecracker Smoke In Chennai On Monday? &nbsp;&nbsp; ETV Bharat",
+            "publisher": "ETV Bharat",
+            "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYlZHbllRZDgyTzNMbzdYdzlWV3BabmFwNmpIWnR6WGNvM1VzZzlNam1RaWpNVGM5bll1a2VjZkZ1eko5Zjc5QVZEQUs4di1uNTNJT21oLXdjdTlNTHplYVpVcFlZOHpGQkdobGlMa0VJbnlSal9LV2l6dnVGUU02UWR5TmNaZ0xBZGFVWHhFRURmSWlDTjdIRTJPN29kRFlxV0VvWGNIWlBvMTRfOHBtclRBckFGby1jSVF0YjFHZ0xqNC14X0FZ0gHMAUFVX3lxTFB5elA5MzZqS2NrSmQ3U0pUSUJzRVhaSDhSaXhDSWJHdWt4RVRtZVVoZE5aYW5aZHVuajFiQjlDVURlbVhvbnVQeDVoYlJoTVE4SzliOWhJQjdqbXNfd0hVUkxlY3pTWEtuZmFwQnpKSzl1cUZtSHdac19WYkJBaW1lVnVHaFQwLWwtcnhVQ2tVdkxvWjM0RVdIalRJRktmZW0yaDJkT0hCeHMxZmZEVENpWDFkbDJJSlpyaXpmc0dwWEtfX2ZnamV0aFpHQw?oc=5",
+            "published_at": "2026-11-10T08:00:00+00:00",
+            "search_query": "\"Bengaluru\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:30.734998+00:00",
+            "matched_dimensions": [],
+            "matched_keywords": {},
+            "relevance_score": 10,
+            "relevance_status": "low_relevance",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Karnataka",
+            "region": "Mysuru",
+            "title": "'January 12 Vidudala': Venkatesh and Kalyan Ram shoot power-packed fight sequence and a song for Anil Rav - The Times of India",
+            "description": "'January 12 Vidudala': Venkatesh and Kalyan Ram shoot power-packed fight sequence and a song for Anil Rav &nbsp;&nbsp; The Times of India",
+            "publisher": "The Times of India",
+            "article_url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPdXRfVW5JOVBlRGxJQ0RFZ1ZJUDlXX0VPaWhhQVZnUVR3NlJZa041R3VTdFc4dm9CT3JhM1JRbDcwM0VNcEs4Mkl2OVVERTVyRUNQcFk0R2dyamplZG1DbGtmSDc1Rk5kZkphMGVIaUZpNkVxeHRtYnhsZ0FLUlNUMWxrYngweDRROGJqYlhBaXdxOWlGTmF1bTdvYVdoTjl3UU5CWnAzSmpxMlpSQ1ZKSnBZOTRmczBPUU1IcFFqNmZTdE1KclNzSTIxVFBpUEZjWG9PbjhEbzVVUVpFTUFSOWhRTk9Jd2dhRTdLLW96TEZjeTBiOWxBbk9OUkREbC1aSm01cWhVQVhFclplYWxwbEpDUGoyTW9wX3JLQkNQU1hnOE9pekJuSXAwWWk2R2piX0xfbTBiVXYwS3JxazVXR3gtYWhGZFpoWFZKbGxleU8yd2pwQXp2VHkyX003NW5SQTFiMmxzSHZiQmhXWUVWYldja25XZ0daWWfSAf8CQVVfeXFMTndyTmZuNC04cVZlMjN6dENRMk94d0hzX19EREZobzZTWEtjcndIWUJkcm5vUHltdGhrbkpScHV2NXkyWFUwU3gtYjMwZHIwcmZRS2Jpa1JGS0hUWGNidXhLSjFaRldFZC13RXdTYWhVSlFwcWhtTlhUcWxic1d5UENkWHFuUkIwWlRtLVhhczlsM1J2TWJFbEg3U3RiWUlXMktnR1dCeE5SMjRGU1hUSUFDYVlleWRuWF9pTU9MNEFGSG9Ub21mMVA4Q0xCYldKblFYTVpxTHc2Yk1XYXJTVUhENUFMTklaWkw0NS1yeDFMQVU1Q05zbzEtYUNxaVM5Z3NpS3JjYTFRZEswajV0aHkwTEQwRWR1ckJtUmJKdDFnR2g5U2x4bDBnbmpBOHBidGRwSk50Smx5RERXVkh4QWpmWGFiUDJ4cG5mcEtYcEJybDdIMWJUM0Jvb0ZEdDM4SE5RTFFKMW9KZ09BanJiNEdzMkJOZ2NqSDRVNjJWZFU?oc=5",
+            "published_at": "2026-11-05T08:00:00+00:00",
+            "search_query": "\"Mysuru\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:31.874175+00:00",
+            "matched_dimensions": [],
+            "matched_keywords": {},
+            "relevance_score": 10,
+            "relevance_status": "low_relevance",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        },
+        {
+            "state": "Karnataka",
+            "region": "Mysuru",
+            "title": "Venkatesh, Kalyan Ram begin Kazakhstan schedule of 'January 12 Vidudala' - Daijiworld",
+            "description": "Venkatesh, Kalyan Ram begin Kazakhstan schedule of 'January 12 Vidudala' &nbsp;&nbsp; Daijiworld",
+            "publisher": "Daijiworld",
+            "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CYVRBMFZlZEJvYkFkNjFUb1JDcU53WkszVG4xcUFQR2VmNFNZNTQwVWt3bVN6OHlmYlJMOTZKV0s3Q1dfblFpblE0VDU1d0pJUnlmRW55c096NVl6d0pUSjlZdGtnTndXMnc?oc=5",
+            "published_at": "2026-11-05T15:58:37+00:00",
+            "search_query": "\"Mysuru\" (Sankranthi OR Sankranti OR Pongal) (business OR market OR agriculture OR harvest OR retail OR festival) when:30d",
+            "discovery_source": "Google News RSS",
+            "retrieved_at": "2026-12-05T04:49:31.874213+00:00",
+            "matched_dimensions": [],
+            "matched_keywords": {},
+            "relevance_score": 10,
+            "relevance_status": "low_relevance",
+            "quality_checks": {
+                "title_available": true,
+                "publisher_available": true,
+                "publication_date_available": true,
+                "https_url_available": true
+            }
+        }
+    ],
+    "evaluation_method": "Rule-based keyword relevance and metadata checks"
+}

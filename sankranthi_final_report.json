@@ -1,0 +1,249 @@
+{
+    "project": "Sankranthi Regional Intelligence",
+    "festival": "Sankranthi and Pongal 2027",
+    "report_generated_at": "2026-12-05T10:35:20.221141",
+    "project_overview": {
+        "objective": "Analyze cultural, business and agricultural sentiment for the 2027 Sankranthi and Pongal season.",
+        "states_covered": [
+            "Andhra Pradesh",
+            "Telangana",
+            "Tamil Nadu",
+            "Kerala",
+            "Karnataka"
+        ]
+    },
+    "evidence_summary": {
+        "total_articles": 30,
+        "relevant_articles": 14,
+        "regions_identified": 7
+    },
+    "overall_summary": "Preparations for the 2027 Sankranthi and Pongal season are showing intense demand across travel and entertainment sectors, alongside administrative interventions. Significant travel crunches have emerged with trains to Andhra Pradesh and Tamil Nadu experiencing heavy waitlists, regret statuses, and early sell-outs months in advance. In the entertainment sector, film releases such as 'Pocket Novel' have officially locked in Pongal 2027 release dates. On the governance side, Tamil Nadu has appointed senior IAS officers to monitor the production of free Pongal gifts, while law enforcement in Hyderabad and Chennai has cracked down on the procurement and sale of banned Chinese manja. Agricultural sentiment largely lacks direct, current production updates in the provided text, and agricultural analysis is based on insufficient evidence beyond historical festival context.",
+    "sentiment_analysis": {
+        "cultural": {
+            "sentiment": "positive",
+            "key_observations": [
+                "High public enthusiasm and early travel planning, evidenced by train tickets selling out months in advance in Hyderabad, Vijayawada, Visakhapatnam, and Chennai.",
+                "Entertainment industry alignment with festival dates, such as the Pongal 2027 release lock for 'Pocket Novel' featuring Vijay Sethupathi.",
+                "State-level administrative involvement in Tamil Nadu to manage free Pongal gift distributions via senior IAS officers.",
+                "Law enforcement crackdowns on illegal items like Chinese manja across Hyderabad and Chennai to ensure safe celebrations."
+            ],
+            "evidence_urls": [
+                "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVUprV1FHNEpCbWNQOXdEUHNVNU9WdTktSWV0YTJWZjRfMXhUdHZSNDBVUEp0MjQ3QkZHaXczUzVNakR0NGtUTWc3Q2NLUXpEV0t6cGZtMDZ3Y19OUFY0OFZqMG1yM1JadWFKSHQ0dUxaYTM1VVlqa2ZfdWtQa0FtN0lCd3Q5ZFZVVlhWX2tjUEkyTjhfUHlEczYxNE4yWWY1ZEdKWktaaF95QTQtZVFDWFZOb9IBwAFBVV95cUxPQXRWNEw1TGU3a2MxbmhabVRtNDBpWmE3QlluTV9tTEdHNk1DdjlINDVrc0FoYV9sNG8wQ2R2MXFQTXBuTlpmWi1tMmV1WGJZNnVLTlBlc0RxVFJ3NnJyN0NzUl9SbVNIZnlDUnF6eUhWa29IQzFnZjhwNWlyd01IdnFOa0gxVkFFZE1sVnlzRFJ1dmNLZ1NENzAyNURoLWVNbEhvZjMzb1lac1A1Rm9YQklUMUctc3VrM0xWME9iN3c",
+                "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRDNUOFhJbEZHdl91UlNDQlh5cEFtdzVPcEYwX0UwVHQzNW55dlNfdGZEMkRzeWljSnFwQ3V0cGJZZ1dDZk1POW5IZ29YakdKTjdoaF9QaDluVWJLQy1fbFpnUV9faHdSYnVDdktJOFlreDI0V2JsNGZoaVdMZVBJcnF2bXp0M1prWm1rY0FjcWUwbHdRTDdFbWJnMGlEaExpLVV4RlRMeVM4RHhZSEZMTTNQODBjcTJ2RnBRbWVrbXJNVWZQX1ljVXBWNWFIN0tDdnkw0gHYAUFVX3lxTE12SHVsOWpwMldLeENtWWVkYXlNdjdoSUxqMWRGOEZLSURjNS1SWnFIRGd0UUVVSGxBZEVrX3NmWHFFOFRnU2RqZG5jRk9yVHFYSm10NXhmZXFCYU1ZeVZHbkdfN2pUMmlSdHpRdnJrNHJMX0J0LVB2OHZ1clBhNXRQTEdkblcyRWl4dTB3R0E5SDVCVlk2eWxHUW42aUhiTFZLN3ZIUUQwYVVGNkZ5U1J5Z0VrUXpGQmhXOWVuTExvNWYyakpIWDJuVUNOalA3cXdUZ1pkR2R0Xw",
+                "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUk96OVgwRW44WjZ3TjVrSmpyb3p3TlB6bVB6NEE3REQ5eW12ZjF3Qm05V1ZjMUUtMmdadnFCR1BWUnhzeE51cUpJRnp5TlRwR2VmWUk5Ym5KNGpGcG5FRV9KbVdES0RjSm5GZnlqdVBWUVI3NmhtdkRKNDN6LTVja0dBWE9LUTR0Ym03Mm1NaHFVSjQ1bTJGMmdFTlFUTGF5SWRHbkxaY25vYTF2cEtzNkluQlN5b0p5S2Y1UVZCZDZleFVRV055ckxJSVpXU3NnUHJCam81OW10TmxVa1hNUDNoUU5IaUNXZ0M4dXZPN1prYzM2cDN2dmFIWm9PRHRlNG9hN1FWblVZR0RDX2JV0gGUAkFVX3lxTE5UQlRKZk9PSWd5Ujd6azFwR2Z1WW1teHBrSFUySEpKYXVWOGFReDhSSmNRWldIaUlQWDM4anE3d1RDZWl3dDBScDk1Qm14OTlaZDE2TVB6S3NWcTU4OGZlYmRKa0QyX0FjNW5aMFc1TGpTbzdpbjVaR2d6VVpBOFFNRWduRXlZS2tfdGI0VkpqNkdPckRmeWI2YWhPYVF0NXJoVU1TM2RRVndwV0lmbW8ycFZNMjYtWFlZcEozMDBWWXh6X2ZPZnlnR1JPeE5sZEJoYXFqa0xIZ3pnbElOSS0zdVo5RjlfZnhpd2dRWlRhMlF2Nm9QRFROalZhOUtEVGROLWllWExhdmgwdTY4U3Q2QnNaQg"
+            ]
+        },
+        "business": {
+            "sentiment": "positive",
+            "key_observations": [
+                "Massive advance booking surges on railways (reported in Hyderabad, Vijayawada, Visakhapatnam, and Chennai) indicating robust demand for travel services and hospitality.",
+                "Advance festival releases locked for January 2027 (e.g., 'Pocket Novel'), signaling active film distribution and box-office monetisation plans.",
+                "Government procurement and monitoring frameworks are active in Tamil Nadu regarding free festival gift packages."
+            ],
+            "opportunities": [
+                "High demand for travel, ticketing, and transit solutions across routes into Andhra Pradesh and Tamil Nadu.",
+                "Media, streaming, and theatrical distribution windows tied to the Pongal 2027 movie releases.",
+                "Retail and local manufacturing opportunities surrounding festival goods, provided they comply with local safety regulations (excluding banned items like Chinese manja)."
+            ],
+            "risks": [
+                "Severe supply-demand imbalances in passenger transport resulting in unconfirmed tickets ('regret' status), which may cause consumer friction.",
+                "Legal and regulatory penalties for businesses dealing in prohibited merchandise (such as Chinese manja enforcement actions in Hyderabad and Chennai)."
+            ],
+            "evidence_urls": [
+                "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRDNUOFhJbEZHdl91UlNDQlh5cEFtdzVPcEYwX0UwVHQzNW55dlNfdGZEMkRzeWljSnFwQ3V0cGJZZ1dDZk1POW5IZ29YakdKTjdoaF9QaDluVWJLQy1fbFpnUV9faHdSYnVDdktJOFlreDI0V2JsNGZoaVdMZVBJcnF2bXp0M1prWm1rY0FjcWUwbHdRTDdFbWJnMGlEaExpLVV4RlRMeVM4RHhZSEZMTTNQODBjcTJ2RnBRbWVrbXJNVWZQX1ljVXBWNWFIN0tDdnkw0gHYAUFVX3lxTE12SHVsOWpwMldLeENtWWVkYXlNdjdoSUxqMWRGOEZLSURjNS1SWnFIRGd0UUVVSGxBZEVrX3NmWHFFOFRnU2RqZG5jRk9yVHFYSm10NXhmZXFCYU1ZeVZHbkdfN2pUMmlSdHpRdnJrNHJMX0J0LVB2OHZ1clBhNXRQTEdkblcyRWl4dTB3R0E5SDVCVlk2eWxHUW42aUhiTFZLN3ZIUUQwYVVGNkZ5U1J5Z0VrUXpGQmhXOWVuTExvNWYyakpIWDJuVUNOalA3cXdUZ1pkR2R0Xw",
+                "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU25EMG5TRDlra3BoYW5YLVE3bmFDTnU5RnZrWTJBTFd2dGxpa0tlaURPWFRaOFYyV3RFd2JTQmdfeFVqbWN3MW45WnRHNzJfLUdpMmR4a1Zzc256UU9MTmN6ZDZRMTkxRURXekVpWFNwTHRSbkl6TTdKd1dQUHpjQ3B2eEltMldpaEpRUDVWT2Q4aGxXN2JQZm1XWGhCR2VvYnItc0Q4cUFQRnNaNFhNSVNyZDhzcjFua25MZlpGc3o4R3dtdXNhUERPUHpfTExvVXU4WGlWdzliWk3SAeABQVVfeXFMTmFJVnNYTU9MLXV6eW9RMGpjVkpjeEhIZG9oSldoRW1rNVNfYTVXdGRvYk5hUGRxV3o2QUJwTVFMQWtCbUtEc195QW5yYWdXaDhYOThBZkdqSXRTLWZPaHFhbXlnQWIxSHUyMzZHUzZtT2ZLTDA5ZExqTFBDeG45U1RxZkpkUk1XQl9lT3FWYi10cmRQSjU2R1hGaVF6amhXVzYyeGVNODFSVm9Gc1FJVlJRYkFDTFhtSjgwSEJnV1JvVDRFRl9iRGhNTmg2c3RZZWJMWUtJZlc0cEtUVjFGbEQ",
+                "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUm9raFZ5LXFFVEVzaGNmbEtDMkNnTlFsUXhXUE1DN0NXTGM1TTNPeU9aSW15NS1wRTREOVc4eWE1bF9YQWRBUjJGVGZ3cUp6UEFFcVp3Qm9nOU9Xc3Yxc1lGdUQ3Ujk0N1dwamFTVFluUkJjc2F6dURBRkxwM0RjMW1iZU42TTh6Yk9XTC1wdFBwQThKTGx1b2IwRWNSUkNidGdxY0tkek1pY2NBekE"
+            ]
+        },
+        "agricultural": {
+            "sentiment": "insufficient_evidence",
+            "key_observations": [
+                "The evidence recognizes Sankranthi and Pongal broadly as traditional harvest festivals celebrating rice and agriculture, but provides no specific data on crop yields, farmer incomes, monsoon conditions, or market prices for the 2027 season."
+            ],
+            "opportunities": [],
+            "risks": [],
+            "evidence_urls": [
+                "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jWjhBRkJjQmQ0M1U5eTA5cWljM0VKNzRWU2c1YVVEVlg3V0pENUk5R015VWdOQ2lRWTQ1ZEZOcDZsc3doNVNfUVdTZDV3c29m"
+            ]
+        }
+    },
+    "regional_intelligence": {
+        "regional_evidence": {
+            "Vijayawada": {
+                "state": "Andhra Pradesh",
+                "article_count": 3,
+                "evidence_urls": [
+                    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVUprV1FHNEpCbWNQOXdEUHNVNU9WdTktSWV0YTJWZjRfMXhUdHZSNDBVUEp0MjQ3QkZHaXczUzVNakR0NGtUTWc3Q2NLUXpEV0t6cGZtMDZ3Y19OUFY0OFZqMG1yM1JadWFKSHQ0dUxaYTM1VVlqa2ZfdWtQa0FtN0lCd3Q5ZFZVVlhWX2tjUEkyTjhfUHlEczYxNE4yWWY1ZEdKWktaaF95QTQtZVFDWFZOb9IBwAFBVV95cUxPQXRWNEw1TGU3a2MxbmhabVRtNDBpWmE3QlluTV9tTEdHNk1DdjlINDVrc0FoYV9sNG8wQ2R2MXFQTXBuTlpmWi1tMmV1WGJZNnVLTlBlc0RxVFJ3NnJyN0NzUl9SbVNIZnlDUnF6eUhWa29IQzFnZjhwNWlyd01IdnFOa0gxVkFFZE1sVnlzRFJ1dmNLZ1NENzAyNURoLWVNbEhvZjMzb1lac1A1Rm9YQklUMUctc3VrM0xWME9iN3c?oc=5",
+                    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZEdJMWdRSlFkTVFOdi1Zc3UxeGZSenBZQ0NKNEtoMXowNkxvWlVSRG5JdVZRVU93bmkzcTJ4U0cwbnNuUF9SaVYzZ1JLTUJJdzRzTE5vWEtCcEpFOGJjWVotNnNKR2F0Ml9TM2ZweHZneHZINkVHMzVrQjV5UWpqaUpfTnBLQktuRVV2Y2E5UEZTRy0wcGJ3anRuYw?oc=5",
+                    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYlpMTC1sLUptTFVNWlVYNTRmNm4xQ0szenVmcVpPdnFzUkFfUFgyOXJFNENELS1udGtQZl92LW5EZmthUlUxd01KWENkRU5jUzJrUTdSVmZlVldUeE16c3J1Z3JVaVFRMTB0N1kxYmltQmZsNTV3WUdMaGRkZF9aaGJKeVV6QQ?oc=5"
+                ]
+            },
+            "Visakhapatnam": {
+                "state": "Andhra Pradesh",
+                "article_count": 2,
+                "evidence_urls": [
+                    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeXVkbFBkTVpULTdxOUtYbUZkSXh2Vy1UeE84ZDViUFd0UDJMR0xoNDRrVWk5QXVzVEJnQmJQejNranhGbm1WcUFJYnBPeWpNZmVCU0FZdkN2VEN2RmlnQVBkcGZBSVBIZ09sZk9FSEptbVF2Z3pnX053bk85LU14X1VPTHcyMFRnWXJpTnNhVkQxNXU3YmlOLVBYS0ZCUG95U3hPQzhnaEJSYXJNTWVJa1FXZ0tyXzJBWnFRYjF6c1ZRWnPSAcoBQVVfeXFMT1M3STJzMnNFZVFfaE5ESzRKRU4xbDZVY256R0ZFRFpHNTBvYkNZa003LTFNdnd5a01UNVJ4VkxwQ211MjdTRkNmOUVLYTBPOG5oWVQ2bzFGSzh3TFhGZHRWVUxoeEhLN0pSYzVvTHZDTHRSejJneGE1Vm1PNXNwVlFzQkFSamI0QU52bHQwTmRhVC01d1JHeUVFbzYycy10ZUJDeTJiZ1lPak5tYmM2WkV4QlVpSnlPNTBNbE90N1NpSkJ1YWh2UjhZdw?oc=5",
+                    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRDNUOFhJbEZHdl91UlNDQlh5cEFtdzVPcEYwX0UwVHQzNW55dlNfdGZEMkRzeWljSnFwQ3V0cGJZZ1dDZk1POW5IZ29YakdKTjdoaF9QaDluVWJLQy1fbFpnUV9faHdSYnVDdktJOFlreDI0V2JsNGZoaVdMZVBJcnF2bXp0M1prWm1rY0FjcWUwbHdRTDdFbWJnMGlEaExpLVV4RlRMeVM4RHhZSEZMTTNQODBjcTJ2RnBRbWVrbXJNVWZQX1ljVXBWNWFIN0tDdnkw0gHYAUFVX3lxTE12SHVsOWpwMldLeENtWWVkYXlNdjdoSUxqMWRGOEZLSURjNS1SWnFIRGd0UUVVSGxBZEVrX3NmWHFFOFRnU2RqZG5jRk9yVHFYSm10NXhmZXFCYU1ZeVZHbkdfN2pUMmlSdHpRdnJrNHJMX0J0LVB2OHZ1clBhNXRQTEdkblcyRWl4dTB3R0E5SDVCVlk2eWxHUW42aUhiTFZLN3ZIUUQwYVVGNkZ5U1J5Z0VrUXpGQmhXOWVuTExvNWYyakpIWDJuVUNOalA3cXdUZ1pkR2R0Xw?oc=5"
+                ]
+            },
+            "Hyderabad": {
+                "state": "Telangana",
+                "article_count": 2,
+                "evidence_urls": [
+                    "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdWJsS2Qxc3doN2oxYlNmX0FTdDloS1NZbTVyN25rLTRXbWlTMndSc1U2b1JGYlJEdlZfcWVYSFdWNEJ4SVBnbGdnZzlXeGo2Y1pZT2szZjNoeHI4WVNQdTdrTWxEUXpvY0lFNER1NThqbVMyRHYyTUdZSFFWTklWMVVXTEJUeGxrbzFnSlNXeDdVbG9LM2ZISFNlQlh4OU5pOVdtblYwNzJYSTBsbDk2dHlMbDlHYVBfMlR5Ny1UMm1oWlpibkJMWlJZZFRTdnPSAc8BQVVfeXFMTnVibEtkMXN3aDdqMWJTZl9BU3Q5aEtTWW01cjduay00V21pUzJ3UnNVNm9SRmJSRHZWX3FlWEhXVjRCeElQZ2xnZ2c5V3hqNmNaWU9rM2YzaHhyOFlTUHU3a01sRFF6b2NJRTREdTU4am1TMkR2Mk1HWUhRVk5JVjFVV0xCVHhsa28xZ0pTV3g3VWxvSzNmSEhTZUJYeDlOaTlXbW5WMDcyWEkwbGw5NnR5TGw5R2FQXzJUeTctVDJtaFpaYm5CTFpSWWRUU3Zz?oc=5",
+                    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXMTFyTEMxOXo3LTc0bE4wR0wzTFFZbnZBUEh6aU5BTDJWblRJZ21tVXg0X2o3M1JwUC1fWHl3ejdlTDN6Q1RTanhhbjlRQWxjLU9MZnBGTEF3S1JBUENjNU1Sem1SODVXV2tEU2RoNTU2aW4xdlNv?oc=5"
+                ]
+            },
+            "Chennai": {
+                "state": "Tamil Nadu",
+                "article_count": 3,
+                "evidence_urls": [
+                    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU25EMG5TRDlra3BoYW5YLVE3bmFDTnU5RnZrWTJBTFd2dGxpa0tlaURPWFRaOFYyV3RFd2JTQmdfeFVqbWN3MW45WnRHNzJfLUdpMmR4a1Zzc256UU9MTmN6ZDZRMTkxRURXekVpWFNwTHRSbkl6TTdKd1dQUHpjQ3B2eEltMldpaEpRUDVWT2Q4aGxXN2JQZm1XWGhCR2VvYnItc0Q4cUFQRnNaNFhNSVNyZDhzcjFua25MZlpGc3o4R3dtdXNhUERPUHpfTExvVXU4WGlWdzliWk3SAeABQVVfeXFMTmFJVnNYTU9MLXV6eW9RMGpjVkpjeEhIZG9oSldoRW1rNVNfYTVXdGRvYk5hUGRxV3o2QUJwTVFMQWtCbUtEc195QW5yYWdXaDhYOThBZkdqSXRTLWZPaHFhbXlnQWIxSHUyMzZHUzZtT2ZLTDA5ZExqTFBDeG45U1RxZkpkUk1XQl9lT3FWYi10cmRQSjU2R1hGaVF6amhXVzYyeGVNODFSVm9Gc1FJVlJRYkFDTFhtSjgwSEJnV1JvVDRFRl9iRGhNTmg2c3RZZWJMWUtJZlc0cEtUVjFGbEQ?oc=5",
+                    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVlpDWU5zUnhSM3hMZzIyZXl0NzNfNnBGckhUVXdyRDRUSTE0N1AwLUFlb1I1QW5RbGg5dEVkcy14OEZONzllZU5ERUllQXhKblFEVVktWlpJZ2hIMnYzR3RfNlVGeWJ6Y2o0WGhxNW5LTW94aDE1Q0ZUQVBqb2hCYTJzWGRuVzExUlE2cUR6dkVvd01RMlhneWNZZi1oZ0UwNy1kRmpOVWRlU1VQa3FsZjdsT3M5STI1RFVzNVdGTWRyREpjWjhyOdIBzwFBVV95cUxOdWJsS2Qxc3doN2oxYlNmX0FTdDloS1NZbTVyN25rLTRXbWlTMndSc1U2b1JGYlJEdlZfcWVYSFdWNEJ4SVBnbGdnZzlXeGo2Y1pZT2szZjNoeHI4WVNQdTdrTWxEUXpvY0lFNER1NThqbVMyRHYyTUdZSFFWTklWMVVXTEJUeGxrbzFnSlNXeDdVbG9LM2ZISFNlQlh4OU5pOVdtblYwNzJYSTBsbDk2dHlMbDlHYVBfMlR5Ny1UMm1oWlpibkJMWlJZZFRTdnM?oc=5",
+                    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcTc5YnRBYUNaUlF6bk12R2xnNDdJa2dDTU92VkFrRk8wTG1pUjBkVm1Ual9zTmNWeWV6eHBxSk00NkVhbk9IU1pZZkZHTzVYamVuanEzY1A0RnRPNy1rZnhDaWtpOTM2X3k2Mmc2UEFfRFlXd1ROSS1xVW5NeVdBazJTbDV6SnVRbEkxRk5NaVp1NW1mRE11VXJzZVFGSkd1anhyN1VIWEpzUVRtNHFvRVlHY1p0dTEx0gG_AUFVX3lxTE5lQjZnOUlscER0S0VYZUotc3BGZjNYQXhNQk9tUXU4Q3E0T25MVE1rb1IwOW5EVFpKUzY2ZjlZeVV3MmZJT2NreERnbHhyME1yRlFGNGtDTUstRzh0NDBDTEpkQUs4ellaWE5ILVQ2SWQxU241eHVyU05na1dqZHVNNTF2NU5TQkNtWVZ1bFVnNHNnWkpTMjBoY3NQR0RvdlZGLTkzaXFHR1piTjdOUktLcXBOMWI2R2F3Wko0Zmlv?oc=5"
+                ]
+            },
+            "Coimbatore": {
+                "state": "Tamil Nadu",
+                "article_count": 1,
+                "evidence_urls": [
+                    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUm9raFZ5LXFFVEVzaGNmbEtDMkNnTlFsUXhXUE1DN0NXTGM1TTNPeU9aSW15NS1wRTREOVc4eWE1bF9YQWRBUjJGVGZ3cUp6UEFFcVp3Qm9nOU9Xc3Yxc1lGdUQ3Ujk0N1dwamFTVFluUkJjc2F6dURBRkxwM0RjMW1iZU42TTh6Yk9XTC1wdFBwQThKTGx1b2IwRWNSUkNidGdxY0tkek1pY2NBekE?oc=5"
+                ]
+            },
+            "Madurai": {
+                "state": "Tamil Nadu",
+                "article_count": 2,
+                "evidence_urls": [
+                    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jWjhBRkJjQmQ0M1U5eTA5cWljM0VKNzRWU2c1YVVEVlg3V0pENUk5R015VWdOQ2lRWTQ1ZEZOcDZsc3doNVNfUVdTZDV3c29m?oc=5",
+                    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUU1BYkdhTjdJa1hQM1gyY0UyMGVMNGRFX2NoenVjTTJtMmtQanh1eUxsd1c5WW42YjN6bDJCMVBPajk3VndKRkx0cGlXN3lnRFNBejY5bjR3V3lkTFFGNjJJZ0g1ejVfUGZmcXZaTVFXbEJXSXpjTlBjV1RlRUtWdUN0TUoxbnFlWVlpaFRuRHh4N21TSE5qRGFQR2pJdGRqZ25IcDBtLVFnZXgwQzVSeTc1Q0Z2aDhlcEc1YmxkONIBzAFBVV95cUxNZG1ITWlGRVZ5bE9qWkR0TERwUDJxbTRsLV9GUW9tbmtNSXN1RENyQzhvYTF5TTdnWWk5NmZ2akhVVERRYTJLcnV0MG9fMElTeHNUd1hnSHFSOVVEVENicmlEaU44ZW94SHhLZE9fclVNX2JzVmpQQ0QxYjFjdWZ6dEk2a0hhbkJDY3Mzdmcxd0JkYWhEMkUtc2hsYkpyZWtOTW9tOW1hTlM2TkZ3alo5RmZseEpYRHZUZXRubVlJUERGSGt0QlctRFI0aWI?oc=5"
+                ]
+            },
+            "Bengaluru": {
+                "state": "Karnataka",
+                "article_count": 1,
+                "evidence_urls": [
+                    "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUk96OVgwRW44WjZ3TjVrSmpyb3p3TlB6bVB6NEE3REQ5eW12ZjF3Qm05V1ZjMUUtMmdadnFCR1BWUnhzeE51cUpJRnp5TlRwR2VmWUk5Ym5KNGpGcG5FRV9KbVdES0RjSm5GZnlqdVBWUVI3NmhtdkRKNDN6LTVja0dBWE9LUTR0Ym03Mm1NaHFVSjQ1bTJGMmdFTlFUTGF5SWRHbkxaY25vYTF2cEtzNkluQlN5b0p5S2Y1UVZCZDZleFVRV055ckxJSVpXU3NnUHJCam81OW10TmxVa1hNUDNoUU5IaUNXZ0M4dXZPN1prYzM2cDN2dmFIWm9PRHRlNG9hN1FWblVZR0RDX2JV0gGUAkFVX3lxTE5UQlRKZk9PSWd5Ujd6azFwR2Z1WW1teHBrSFUySEpKYXVWOGFReDhSSmNRWldIaUlQWDM4anE3d1RDZWl3dDBScDk1Qm14OTlaZDE2TVB6S3NWcTU4OGZlYmRKa0QyX0FjNW5aMFc1TGpTbzdpbjVaR2d6VVpBOFFNRWduRXlZS2tfdGI0VkpqNkdPckRmeWI2YWhPYVF0NXJoVU1TM2RRVndwV0lmbW8ycFZNMjYtWFlZcEozMDBWWXh6X2ZPZnlnR1JPeE5sZEJoYXFqa0xIZ3pnbElOSS0zdVo5RjlfZnhpd2dRWlRhMlF2Nm9QRFROalZhOUtEVGROLWllWExhdmgwdTY4U3Q2QnNaQg?oc=5"
+                ]
+            }
+        },
+        "regional_insights": [
+            {
+                "region": "Vijayawada & Hyderabad",
+                "state": "Andhra Pradesh & Telangana",
+                "insight": "Early ticket scrambles and 'regret' status on trains from Hyderabad to Andhra Pradesh indicate high travel demand, prompting the addition of extra trains on four routes."
+            },
+            {
+                "region": "Visakhapatnam",
+                "state": "Andhra Pradesh",
+                "insight": "Train tickets to AP sold out two months in advance; local infrastructure projects like the science museum atop Kailasagiri are scheduled to open post-Sankranti."
+            },
+            {
+                "region": "Hyderabad",
+                "state": "Telangana",
+                "insight": "Police enforcement active ahead of the festival, resulting in arrests for selling banned Chinese manja."
+            },
+            {
+                "region": "Chennai & Coimbatore",
+                "state": "Tamil Nadu",
+                "insight": "Southbound Pongal trains face severe unconfirmed ticket rushes, while the state government has appointed senior IAS officers to oversee the production of free Pongal gifts."
+            },
+            {
+                "region": "Madurai",
+                "state": "Tamil Nadu",
+                "insight": "Traditional harvest festival rituals and cultural continuity are highlighted, with cultural associations tied heavily to figures like Solomon Pappaiah."
+            },
+            {
+                "region": "Bengaluru",
+                "state": "Karnataka",
+                "insight": "Media and entertainment announcements originating here confirm major regional film releases ('Pocket Novel') targeting the Pongal 2027 release window."
+            }
+        ]
+    },
+    "business_intelligence": {
+        "business_outlook": "Preparations for the 2027 Sankranthi and Pongal season show intense demand in travel and entertainment sectors alongside administrative interventions, though agricultural data is absent.",
+        "opportunities": [
+            {
+                "region": "Vijayawada & Hyderabad",
+                "state": "Andhra Pradesh & Telangana",
+                "business_sector": "Travel & Logistics",
+                "opportunity": "High demand for travel, ticketing, and transit solutions across routes into Andhra Pradesh and Telangana, supported by the addition of extra trains on four routes.",
+                "supporting_evidence": [
+                    "Early ticket scrambles and 'regret' status on trains from Hyderabad to Andhra Pradesh indicate high travel demand, prompting the addition of extra trains on four routes."
+                ],
+                "confidence": "high"
+            },
+            {
+                "region": "Bengaluru",
+                "state": "Karnataka",
+                "business_sector": "Media & Entertainment",
+                "opportunity": "Media, streaming, and theatrical distribution windows tied to the Pongal 2027 movie releases (e.g., 'Pocket Novel').",
+                "supporting_evidence": [
+                    "Media and entertainment announcements originating here confirm major regional film releases ('Pocket Novel') targeting the Pongal 2027 release window."
+                ],
+                "confidence": "high"
+            },
+            {
+                "region": "Chennai & Coimbatore",
+                "state": "Tamil Nadu",
+                "business_sector": "Travel & Tourism",
+                "opportunity": "High demand for travel and transit solutions addressing severe unconfirmed ticket rushes on southbound Pongal trains.",
+                "supporting_evidence": [
+                    "Southbound Pongal trains face severe unconfirmed ticket rushes."
+                ],
+                "confidence": "high"
+            }
+        ],
+        "risks": [
+            {
+                "region": "Hyderabad & Chennai",
+                "state": "Telangana & Tamil Nadu",
+                "risk": "Legal and regulatory penalties for businesses dealing in prohibited merchandise.",
+                "potential_impact": "Inventory seizure, arrests, and severe legal consequences due to law enforcement crackdowns on banned Chinese manja.",
+                "suggested_action": "Ensure all retail product pipelines completely avoid banned items like Chinese manja to mitigate severe legal and inventory seizure risks."
+            },
+            {
+                "region": "Hyderabad, Vijayawada, Visakhapatnam & Chennai",
+                "state": "Telangana, Andhra Pradesh & Tamil Nadu",
+                "risk": "Severe supply-demand imbalances in passenger transport.",
+                "potential_impact": "Unconfirmed tickets ('regret' status) which may cause consumer friction and dissatisfaction.",
+                "suggested_action": "Transport and logistics providers should review current high-occupancy data on southbound and AP-bound routes to deploy additional chartered or special services where operationally feasible."
+            }
+        ],
+        "sector_insights": [
+            {
+                "sector": "Travel & Logistics",
+                "insight": "Trains to Andhra Pradesh and Tamil Nadu experience heavy waitlists, regret statuses, and early sell-outs months in advance, prompting extra train additions."
+            },
+            {
+                "sector": "Media & Entertainment",
+                "insight": "Film releases such as 'Pocket Novel' have officially locked in Pongal 2027 release dates."
+            },
+            {
+                "sector": "Governance & Retail",
+                "insight": "Tamil Nadu has appointed senior IAS officers to monitor the production of free Pongal gifts, and law enforcement is cracking down on banned Chinese manja."
+            }
+        ],
+        "recommendations": [
+            "Transport and logistics providers should review current high-occupancy data on southbound and AP-bound routes to deploy additional chartered or special services where operationally feasible.",
+            "Entertainment and media entities should stick to planned mid-January 2027 release dates while monitoring competing media schedules.",
+            "Compliance teams must ensure all retail product pipelines completely avoid banned items like Chinese manja."
+        ]
+    },
+    "general_recommendations": [
+        "Transport and logistics providers should review current high-occupancy data on southbound and AP-bound routes to deploy additional chartered or special services where operationally feasible.",
+        "Entertainment and media entities should stick to planned mid-January 2027 release dates (such as the confirmed Pongal slot) while monitoring competing media schedules.",
+        "Compliance teams must ensure all retail product pipelines completely avoid banned items like Chinese manja to mitigate severe legal and inventory seizure risks."
+    ],
+    "evidence_limitations": {
+        "sentiment": [
+            "Lack of direct economic metrics, retail sales figures, or consumer spending volume data for the 2027 festival period.",
+            "Absence of agricultural input metrics, crop output estimates, or farmer sentiment data.",
+            "Geographic concentration of evidence primarily around urban transit hubs (Hyderabad, Chennai, Visakhapatnam, Vijayawada) rather than rural market segments."
+        ],
+        "business": [
+            "Lack of direct economic metrics, retail sales figures, or consumer spending volume data for the 2027 festival period.",
+            "Absence of agricultural input metrics, crop output estimates, or farmer sentiment data (agricultural analysis based on insufficient evidence beyond historical festival context).",
+            "Geographic concentration of evidence primarily around urban transit hubs (Hyderabad, Chennai, Visakhapatnam, Vijayawada) rather than rural market segments."
+        ]
+    }
+}
